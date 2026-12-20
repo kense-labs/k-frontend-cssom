@@ -1,0 +1,8 @@
+{
+  "scope": "CSSOM 动态样式表规则插入器，校验插入索引 `[0, count]` 与规则大括号语法完整性并更新规则计数。",
+  "domain": "现有规则数、插入位置索引与规则语法样本共 36 组样式表插入验证。",
+  "mutant": [
+    "    if idx < 0 || idx > sheet.count {",
+    "    if idx < 0 || idx > sheet.count + 5 {"
+  ]
+}
