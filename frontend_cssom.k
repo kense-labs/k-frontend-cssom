@@ -1,7 +1,7 @@
 namespace frontend_cssom;
 
 import std;
-import .internal.core;
+import .internal.frontend_cssom_core;
 
 struct StyleSheet {
     count:     i64 = 0,
@@ -27,7 +27,7 @@ fn insert_rule(sheet: StyleSheet&, rule: const u8[:], idx: i64) -> RuleResult {
     if idx < 0 || idx > sheet.count {
         return RuleResult { ok: false, rc: 1, count: sheet.count, .. };
     }
-    if !core::has_braces(rule) {
+    if !frontend_cssom_core::has_braces(rule) {
         return RuleResult { ok: false, rc: 2, count: sheet.count, .. };
     }
     if sheet.count >= sheet.max_rules {

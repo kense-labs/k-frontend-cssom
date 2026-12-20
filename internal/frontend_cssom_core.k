@@ -1,4 +1,4 @@
-namespace core;
+namespace frontend_cssom_core;
 
 fn has_braces(rule: const u8[:]) -> bool {
     var open = -1;
