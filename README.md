@@ -1,6 +1,6 @@
 # k-frontend-cssom
 
-K1353 · 动态样式规则 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1353 · 动态样式规则 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 CSSOM 动态样式表规则插入器，校验插入索引 `[0, count]` 与规则大括号语法完整性并更新规则计数。
 
@@ -11,7 +11,7 @@ CSSOM 动态样式表规则插入器，校验插入索引 `[0, count]` 与规则
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import frontend_cssom;`：
 
 ```sh
-k add kense-labs/k-frontend-cssom --version "^0.1.0"
+k add kense-labs/k-frontend-cssom --version "^0.1.1"
 k lock
 k audit
 ```
