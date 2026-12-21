@@ -15,7 +15,7 @@ struct RuleResult {
     count:       i64  = 0,
 }
 
-fn cssom_diagnostic(rc: i64) -> const u8[:] {
+inline fn cssom_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "index_size_error"; }
     if rc == 2 { return "css_syntax_error"; }
@@ -23,7 +23,7 @@ fn cssom_diagnostic(rc: i64) -> const u8[:] {
     return "unknown_error";
 }
 
-fn insert_rule(sheet: StyleSheet&, rule: const u8[:], idx: i64) -> RuleResult {
+inline fn insert_rule(sheet: StyleSheet&, rule: const u8[:], idx: i64) -> RuleResult {
     if idx < 0 || idx > sheet.count {
         return RuleResult { ok: false, rc: 1, count: sheet.count, .. };
     }

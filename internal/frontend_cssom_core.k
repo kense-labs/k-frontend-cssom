@@ -1,6 +1,6 @@
 namespace frontend_cssom_core;
 
-fn has_braces(rule: const u8[:]) -> bool {
+inline fn has_braces(rule: const u8[:]) -> bool {
     var open = -1;
     var close = -1;
     for i in 0..rule.len {
